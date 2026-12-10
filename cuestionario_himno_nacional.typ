@@ -34,7 +34,7 @@
 #qa(3)[¿Dónde lleva el acento métrico cada verso del Himno Nacional?][
   En la tercera, sexta y novena sílaba por ejemplo:
   #v(0.4em)
-  #align(center, table(
+  #centrado(table(
     columns: 10,
     stroke: none,
     align: center,
@@ -42,7 +42,7 @@
     [Tu], [ban], [*de*], [ra es], [un], [*lam*], [po], [de], [*cie*], [lo],
     [1], [2], [*3*], [4], [5], [*6*], [7], [8], [*9*], [10],
   ))
-  #align(center, text(size: 11pt)[(4: sinalefa)])
+  #centrado(text(size: 11pt)[(4: sinalefa)])
 ]
 
 #qa(4)[¿Cómo está compuesto el Himno Nacional musicalmente?][
@@ -476,7 +476,10 @@
   - El estudiante responderá: "Sí prometo".
   - Luego el director concluirá diciendo:
 
-  "En consecuencia, yo, (director de este centro educativo) en nombre de la República de Honduras os confiero el honroso (Título o grado) de #box(width: 6cm, line(length: 100%, stroke: 0.5pt))."
+  "En consecuencia, yo, (director de este centro educativo) en nombre de la República de Honduras os confiero el honroso (Título o grado) de #segun-formato(
+  web: () => [\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_],
+  impreso: () => box(width: 6cm, line(length: 100%, stroke: 0.5pt)),
+)."
 ]
 
 #qa(72)[¿Qué Banderas existieron durante el período colonial en Honduras?][
@@ -739,24 +742,23 @@
 
 = Himno Nacional de Honduras
 
-#align(center)[
+#autores-himno[
   Letra: Augusto C. Coello \
   Música: Carlos Hartling
 ]
-#v(1.5em)
 
 #coro
 
-#columns(2, gutter: 1.5em)[
-  #estrofa[I][#letra-1 #v(0.4em) #refran]
-  #estrofa[II][#letra-2 #v(0.4em) #refran]
-  #estrofa[III][#letra-3 #v(0.4em) #refran]
-  #estrofa[IV][#letra-4 #v(0.4em) #refran]
-  #estrofa[V][#letra-5 #v(0.4em) #refran]
-  #estrofa[VI][#letra-6 #v(0.4em) #refran]
-  #estrofa[VII][#letra-7]
-  #coro
-]
+#estrofas(
+  estrofa[I][#letra-1 #v(0.4em) #refran],
+  estrofa[II][#letra-2 #v(0.4em) #refran],
+  estrofa[III][#letra-3 #v(0.4em) #refran],
+  estrofa[IV][#letra-4 #v(0.4em) #refran],
+  estrofa[V][#letra-5 #v(0.4em) #refran],
+  estrofa[VI][#letra-6 #v(0.4em) #refran],
+  estrofa[VII][#letra-7],
+  coro,
+)
 
 
 = Argumento y Explicación del Himno Nacional

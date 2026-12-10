@@ -89,5 +89,4 @@
   pero todos caerán con honor.
 ]
 
-#let refran = align(center, text(style: "italic", size: 11pt)[Tu bandera, etc., etc.])
 #let coro = estrofa[CORO][#letra-coro]

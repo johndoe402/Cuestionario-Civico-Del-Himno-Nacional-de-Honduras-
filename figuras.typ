@@ -1,4 +1,4 @@
-#import "estilo.typ": azul
+#import "estilo.typ": azul, marco
 
 
 #let flecha(a, b, color: azul) = {
@@ -168,3 +168,8 @@
     rotulo(x2 + 0.45cm, y2, emph[p])
   })
 }
+
+
+#let compas-cuatro-cuartos = marco(compas-cuatro-cuartos)
+#let grafica-doblado = marco(grafica-doblado)
+#let figura-confeccion = marco(figura-confeccion)
