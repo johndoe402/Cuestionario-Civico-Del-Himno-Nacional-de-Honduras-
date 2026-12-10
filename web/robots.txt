@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://johndoe402.github.io/Cuestionario-Civico-Del-Himno-Nacional-de-Honduras-/sitemap.xml
