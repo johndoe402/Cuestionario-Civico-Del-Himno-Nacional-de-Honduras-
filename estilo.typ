@@ -262,19 +262,25 @@
 )
 
 
-#let contenido(total-preguntas) = segun-formato(
-  web: () => html.elem("div", attrs: (id: "contenido"), {
-    etiqueta-html("p", clase: "titulo-contenido")[Contenido]
+#let contenido(..secciones) = segun-formato(
+  web: () => html.elem("details", attrs: (id: "contenido", class: "contenido"), {
+    html.elem("summary")[Contenido]
     outline(title: none)
-    html.elem("nav", attrs: (class: "indice-preguntas", aria-label: "Ir a una pregunta"), {
-      etiqueta-html("p", clase: "titulo-contenido")[Ir a una pregunta]
-      for numero in range(1, total-preguntas + 1) {
-        html.elem("a", attrs: (href: "#pregunta-" + str(numero)), str(numero))
+    html.elem("details", attrs: (class: "indice-preguntas"), {
+      html.elem("summary")[Ir a una pregunta]
+      for (letra, desde, hasta) in secciones.pos() {
+        etiqueta-html("p", clase: "grupo-titulo")[Sección #letra (#desde–#hasta)]
+        etiqueta-html("div", clase: "grupo", {
+          for numero in range(desde, hasta + 1) {
+            html.elem("a", attrs: (href: "#pregunta-" + str(numero)), str(numero))
+          }
+        })
       }
     })
   }),
   impreso: () => outline(title: [Contenido], indent: 1.5em),
 )
+
 
 
 #let boton-arriba = segun-formato(

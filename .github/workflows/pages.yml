@@ -59,7 +59,7 @@ jobs:
           typst compile cuestionario_himno_nacional.typ _site/portada.png --pages 1 --ppi 100
           perl web/markdown.pl _site/index.html "https://johndoe402.github.io/Cuestionario-Civico-Del-Himno-Nacional-de-Honduras-/" > _site/index.md
           cp _site/index.md _site/llms-full.txt
-          cp web/estilo.css web/sitemap.xml web/favicon.svg web/apple-touch-icon.png web/robots.txt web/llms.txt _site/
+          cp web/estilo.css web/nav.js web/sitemap.xml web/favicon.svg web/apple-touch-icon.png web/robots.txt web/llms.txt _site/
           cp "$PDF" _site/
 
       - uses: actions/configure-pages@v5

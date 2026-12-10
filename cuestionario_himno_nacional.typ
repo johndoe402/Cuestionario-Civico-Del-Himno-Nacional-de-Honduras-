@@ -12,7 +12,7 @@
   [Francisco Arístides Medina M.],
 )
 
-#contenido(100)
+#contenido(("A", 1, 48), ("B", 49, 56), ("C", 57, 78), ("F", 79, 100))
 
 
 = Datos clave para memorizar
