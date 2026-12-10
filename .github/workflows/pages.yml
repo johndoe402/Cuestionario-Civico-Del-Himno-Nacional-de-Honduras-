@@ -1,4 +1,4 @@
-name: Publicar en GitHub Pages
+name: Compilar PDF y publicar en GitHub Pages
 
 on:
   push:
@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write # para guardar el PDF actualizado en el repositorio
   pages: write
   id-token: write
 
@@ -16,6 +16,7 @@ concurrency:
 
 env:
   TYPST_VERSION: "0.15.1"
+  PDF: cuestionario_himno_nacional.pdf
 
 jobs:
   build:
@@ -29,11 +30,29 @@ jobs:
             | tar -xJ --strip-components=1 -C /usr/local/bin typst-x86_64-unknown-linux-musl/typst
           typst --version
 
-      - name: Compilar el PDF
+      - name: Compilar el documento con Typst
+        run: |
+          # La fecha del PDF es la del último commit: si el .typ no cambia, el PDF tampoco
+          export SOURCE_DATE_EPOCH=$(git log -1 --format=%ct)
+          typst compile cuestionario_himno_nacional.typ "$PDF"
+
+      - name: Guardar el PDF actualizado en el repositorio
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$PDF"
+          if git diff --cached --quiet; then
+            echo "El PDF no cambió."
+          else
+            git commit -m "Actualizar PDF [skip ci]"
+            git push
+          fi
+
+      - name: Preparar el sitio
         run: |
           mkdir -p _site
           cp web/* _site/
-          typst compile cuestionario_himno_nacional.typ _site/cuestionario_himno_nacional.pdf
+          cp "$PDF" _site/
 
       - uses: actions/configure-pages@v5
 
