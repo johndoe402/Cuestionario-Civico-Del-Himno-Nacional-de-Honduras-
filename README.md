@@ -21,7 +21,10 @@ git clone https://github.com/gaU5ss/Cuestionario-C-vico-Del-Himno-Nacional-de-Ho
 
 | Archivo | Para qué sirve |
 | --- | --- |
-| `cuestionario_himno_nacional.typ` | El documento completo: aquí se hacen todos los cambios. |
+| `cuestionario_himno_nacional.typ` | El contenido del documento: portada, índice, preguntas, himno y explicación. Aquí se hacen casi todos los cambios. |
+| `estilo.typ` | El formato: tamaño de letra, márgenes, colores, títulos y funciones como `qa`, `lista` y `explicacion`. |
+| `figuras.typ` | Las gráficas: el compás de cuatro cuartos, el doblado de la Bandera (D) y la figura para confeccionarla (E). |
+| `himno.typ` | La letra del coro y de las siete estrofas. |
 | `cuestionario_himno_nacional.pdf` | El PDF compilado. GitHub Actions lo actualiza solo. |
 | `web/index.html` | La página de GitHub Pages que muestra el PDF y el botón de descarga. |
 | `.github/workflows/pages.yml` | Compila el `.typ` con Typst, actualiza el PDF y publica la página. |
@@ -30,23 +33,29 @@ No hace falta subir el PDF a mano: el GitHub Action lo vuelve a generar desde el
 
 ## Cómo actualizar el documento
 
-### 1. Editar el archivo `.typ`
+### 1. Editar los archivos `.typ`
 
 Abre `cuestionario_himno_nacional.typ` y haz el cambio. Algunas guías:
 
-- **Pregunta nueva o corregida:** cada pregunta usa la función `qa`:
+- **Pregunta nueva o corregida:** cada pregunta usa la función `qa`. La pregunta va en el primer corchete y la respuesta en el segundo:
 
   ```typst
-  #qa(101)[¿Pregunta?][Respuesta.]
+  #qa(101)[¿Pregunta?][
+    Respuesta. Puede ocupar varias líneas: un salto de línea
+    simple se lee como un espacio.
+  ]
   ```
+
+  Para empezar un párrafo nuevo dentro de la respuesta, deja una línea en blanco.
 
 - **Lista con incisos** (a., b., c., …): usa `#lista(...)` igual que en la pregunta 75.
 - **Nueva sección** (aparece sola en el índice):
   - `= Título` crea un capítulo y empieza en una página nueva.
   - `== Título` crea una sección.
   - `=== Título` crea una subsección.
-- **Letra del himno:** está en las variables `letra-coro` y de `letra-1` a `letra-7`. Si cambias una, se actualiza tanto en el himno como en su explicación.
-- **Tamaño de letra y espaciado:** están al inicio del archivo, en `#set text(...)` y `#set par(...)`.
+- **Letra del himno:** está en `himno.typ`, en `letra-coro` y de `letra-1` a `letra-7`. Si cambias una, se actualiza tanto en el himno como en su explicación.
+- **Tamaño de letra, márgenes y espaciado:** están en `estilo.typ`, dentro de `plantilla`, en `set page(...)`, `set text(...)` y `set par(...)`.
+- **Gráficas:** están en `figuras.typ`. Por ejemplo, `bandera-largo` cambia el tamaño de la gráfica D.
 
 ### 2. Revisar en tu computadora (opcional, recomendado)
 

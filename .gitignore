@@ -1,7 +1,5 @@
-# Credenciales locales: nunca subir
 .env
 
-# Archivos del sistema
 Thumbs.db
 desktop.ini
 .DS_Store

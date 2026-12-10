@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write # para guardar el PDF actualizado en el repositorio
+  contents: write
   pages: write
   id-token: write
 
@@ -32,7 +32,6 @@ jobs:
 
       - name: Compilar el documento con Typst
         run: |
-          # La fecha del PDF es la del último commit: si el .typ no cambia, el PDF tampoco
           export SOURCE_DATE_EPOCH=$(git log -1 --format=%ct)
           typst compile cuestionario_himno_nacional.typ "$PDF"
 
