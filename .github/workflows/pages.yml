@@ -55,7 +55,7 @@ jobs:
           typst compile --features html --format html cuestionario_himno_nacional.typ _site/index.html
           perl -0pi -e 'BEGIN { local $/; open my $f, "<", "web/head.html"; $h = <$f> } s#</head>#$h</head>#' _site/index.html
           typst compile cuestionario_himno_nacional.typ _site/portada.png --pages 1 --ppi 100
-          cp web/estilo.css web/sitemap.xml _site/
+          cp web/estilo.css web/sitemap.xml web/favicon.svg web/apple-touch-icon.png _site/
           cp "$PDF" _site/
 
       - uses: actions/configure-pages@v5
