@@ -7,7 +7,7 @@ Transcripción en [Typst](https://typst.app) del *Cuestionario Cívico del Himno
 - La letra del Himno Nacional.
 - El argumento y la explicación de cada estrofa.
 
-**Ver en línea:** https://gau5ss.github.io/Cuestionario-C-vico-Del-Himno-Nacional-de-Honduras-/
+**Ver en línea:** https://johndoe402.github.io/Cuestionario-C-vico-Del-Himno-Nacional-de-Honduras-/
 
 ## Estructura del repositorio
 
