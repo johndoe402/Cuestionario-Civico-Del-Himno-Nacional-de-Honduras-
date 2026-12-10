@@ -23,6 +23,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Instalar Typst
         run: |
@@ -43,7 +45,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "El PDF no cambió."
           else
-            git commit -m "Actualizar PDF [skip ci]"
+            git commit -m "$(( $(git rev-list --count HEAD) + 1 ))"
             git push
           fi
 

@@ -7,15 +7,7 @@ Transcripción en [Typst](https://typst.app) del *Cuestionario Cívico del Himno
 - La letra del Himno Nacional.
 - El argumento y la explicación de cada estrofa.
 
-- **Ver en línea (GitHub Pages):** https://gau5ss.github.io/Cuestionario-C-vico-Del-Himno-Nacional-de-Honduras-/
-- **Repositorio:** https://github.com/gaU5ss/Cuestionario-C-vico-Del-Himno-Nacional-de-Honduras-
-- **Descargar el PDF:** [`cuestionario_himno_nacional.pdf`](cuestionario_himno_nacional.pdf)
-
-Para descargar el repositorio:
-
-```powershell
-git clone https://github.com/gaU5ss/Cuestionario-C-vico-Del-Himno-Nacional-de-Honduras-.git
-```
+**Ver en línea:** https://gau5ss.github.io/Cuestionario-C-vico-Del-Himno-Nacional-de-Honduras-/
 
 ## Estructura del repositorio
 
@@ -89,9 +81,11 @@ Después sube tu cambio:
 
 ```powershell
 git add .
-git commit -m "Describe aquí el cambio"
+git commit -m "$([int](git rev-list --count HEAD) + 1)"
 git push
 ```
+
+Los commits se nombran solo con un número: 1, 2, 3… El comando de arriba pone el siguiente número automáticamente.
 
 ### 4. Publicación automática
 
@@ -99,12 +93,12 @@ Al hacer `git push` a la rama `main`, el GitHub Action **Compilar PDF y publicar
 
 1. Instala Typst.
 2. Compila el código de `cuestionario_himno_nacional.typ`.
-3. Si el PDF cambió, lo guarda en el repositorio con un commit automático, `Actualizar PDF [skip ci]`, hecho por `github-actions[bot]`.
+3. Si el PDF cambió, lo guarda en el repositorio con un commit automático numerado, hecho por `github-actions[bot]`.
 4. Publica la página en GitHub Pages.
 
 Tarda alrededor de un minuto. Después del commit automático, haz `git pull` antes de tu siguiente cambio, para traer el PDF nuevo y evitar conflictos. El avance se ve en la pestaña **Actions** del repositorio. Si aparece una ❌, abre la ejecución para ver el error. Casi siempre es un error de sintaxis en el `.typ`, y se reproduce igual al compilar en tu computadora.
 
-Para volver a publicar sin hacer cambios, entra a **Actions → Publicar en GitHub Pages → Run workflow**.
+Para volver a publicar sin hacer cambios, entra a **Actions → Compilar PDF y publicar en GitHub Pages → Run workflow**.
 
 ## Notas
 
