@@ -34,7 +34,7 @@ jobs:
 
       - name: Compilar el documento con Typst
         run: |
-          export SOURCE_DATE_EPOCH=$(git log -1 --format=%ct)
+          export SOURCE_DATE_EPOCH=$(git log -1 --format=%ct -- '*.typ')
           typst compile cuestionario_himno_nacional.typ "$PDF"
 
       - name: Guardar el PDF actualizado en el repositorio
