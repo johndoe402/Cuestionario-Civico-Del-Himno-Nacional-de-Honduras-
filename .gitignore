@@ -1,0 +1,10 @@
+# Credenciales locales: nunca subir
+.env
+
+# El PDF se genera automáticamente en GitHub Actions
+*.pdf
+
+# Archivos del sistema
+Thumbs.db
+desktop.ini
+.DS_Store
