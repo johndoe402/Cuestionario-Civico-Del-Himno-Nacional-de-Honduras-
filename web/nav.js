@@ -8,10 +8,20 @@ function ajustarContenido() {
 ajustarContenido();
 pantallaAncha.addEventListener("change", ajustarContenido);
 
+function cerrarMenu() {
+  if (!pantallaAncha.matches) contenido.open = false;
+}
+
 contenido.addEventListener("click", (evento) => {
-  if (evento.target.closest("a") && !pantallaAncha.matches) {
-    contenido.open = false;
-  }
+  if (evento.target.closest("a")) cerrarMenu();
+});
+
+document.addEventListener("click", (evento) => {
+  if (!contenido.contains(evento.target)) cerrarMenu();
+});
+
+document.addEventListener("keydown", (evento) => {
+  if (evento.key === "Escape") cerrarMenu();
 });
 
 const enlaces = [...contenido.querySelectorAll('nav[role="doc-toc"] a')];

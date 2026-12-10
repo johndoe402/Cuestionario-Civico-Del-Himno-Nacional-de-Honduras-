@@ -265,17 +265,19 @@
 #let contenido(..secciones) = segun-formato(
   web: () => html.elem("details", attrs: (id: "contenido", class: "contenido"), {
     html.elem("summary")[Contenido]
-    outline(title: none)
-    html.elem("details", attrs: (class: "indice-preguntas"), {
-      html.elem("summary")[Ir a una pregunta]
-      for (letra, desde, hasta) in secciones.pos() {
-        etiqueta-html("p", clase: "grupo-titulo")[Sección #letra (#desde–#hasta)]
-        etiqueta-html("div", clase: "grupo", {
-          for numero in range(desde, hasta + 1) {
-            html.elem("a", attrs: (href: "#pregunta-" + str(numero)), str(numero))
-          }
-        })
-      }
+    etiqueta-html("div", clase: "panel", {
+      outline(title: none)
+      html.elem("details", attrs: (class: "indice-preguntas"), {
+        html.elem("summary")[Ir a una pregunta]
+        for (letra, desde, hasta) in secciones.pos() {
+          etiqueta-html("p", clase: "grupo-titulo")[Sección #letra (#desde–#hasta)]
+          etiqueta-html("div", clase: "grupo", {
+            for numero in range(desde, hasta + 1) {
+              html.elem("a", attrs: (href: "#pregunta-" + str(numero)), str(numero))
+            }
+          })
+        }
+      })
     })
   }),
   impreso: () => outline(title: [Contenido], indent: 1.5em),
