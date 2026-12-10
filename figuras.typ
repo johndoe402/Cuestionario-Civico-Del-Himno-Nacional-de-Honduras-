@@ -170,6 +170,15 @@
 }
 
 
-#let compas-cuatro-cuartos = marco(compas-cuatro-cuartos)
-#let grafica-doblado = marco(grafica-doblado)
-#let figura-confeccion = marco(figura-confeccion)
+#let compas-cuatro-cuartos = marco(
+  compas-cuatro-cuartos,
+  "Cómo marcar el compás de cuatro cuartos del Himno Nacional: 1 abajo, 2 a la izquierda, 3 a la derecha y 4 arriba",
+)
+#let grafica-doblado = marco(
+  grafica-doblado,
+  "Cómo doblar la Bandera Nacional de Honduras: bandera extendida, primera, segunda y tercera fase, y fase final",
+)
+#let figura-confeccion = marco(
+  figura-confeccion,
+  "Cómo confeccionar la Bandera Nacional de Honduras: rectángulo ABCD con los quiebres ef y gh, el cuadrilongo onmp y la posición de las cinco estrellas",
+)

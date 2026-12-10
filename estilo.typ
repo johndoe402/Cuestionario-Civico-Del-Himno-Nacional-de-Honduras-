@@ -1,11 +1,10 @@
 #let azul = rgb("#0b4f9c")
 
-#let titulo-documento = "Cuestionario Cívico del Himno Nacional de Honduras"
+#let titulo-documento = "Cuestionario Cívico del Himno de Honduras: 100 respuestas"
 
 #let descripcion-documento = (
   "Las 100 preguntas y respuestas del Cuestionario Cívico del Himno Nacional de Honduras, "
-    + "con la letra del Himno, la explicación de cada estrofa y las gráficas de la Bandera. "
-    + "Gratis y en PDF de 244 KB."
+    + "con la letra, la explicación de cada estrofa y PDF gratis."
 )
 
 
@@ -18,8 +17,12 @@
   html.elem(nombre, attrs: atributos, contenido)
 }
 
-#let marco(figura) = segun-formato(
-  web: () => html.elem("div", attrs: (class: "figura"), html.frame(figura)),
+#let marco(figura, descripcion) = segun-formato(
+  web: () => html.elem(
+    "div",
+    attrs: (class: "figura", role: "img", aria-label: descripcion),
+    html.frame(figura),
+  ),
   impreso: () => figura,
 )
 
@@ -96,7 +99,7 @@
     html.elem(
       "a",
       attrs: (class: "boton", href: "cuestionario_himno_nacional.pdf", download: ""),
-    )[Descargar PDF (244 KB)]
+    )[Descargar PDF (288 KB)]
   }),
   impreso: () => align(center + horizon)[
     #text(size: 26pt, weight: "bold", fill: azul)[#titulo]
@@ -126,6 +129,7 @@
     etiqueta-html("div", clase: "respuesta", respuesta)
   }),
   impreso: () => block(breakable: true, below: 1.9em)[
+    #metadata(numero)#label("pregunta-" + str(numero))
     #text(weight: "bold")[#numero. #pregunta]
     #v(0.6em, weak: true)
     #grid(columns: (2em, 1fr), [*R.*], respuesta)
@@ -212,8 +216,8 @@
 )
 
 
-#let explicacion(titulo, letra, argumento, cuerpo) = {
-  heading(level: 2, titulo)
+#let explicacion(titulo, id, letra, argumento, cuerpo) = {
+  [#heading(level: 2, titulo)#label(id)]
 
   segun-formato(
     web: () => etiqueta-html("div", clase: "letra", etiqueta-html("p", letra)),
@@ -241,3 +245,69 @@
   web: () => etiqueta-html("div", clase: "centrado", contenido),
   impreso: () => align(center, contenido),
 )
+
+
+#let pregunta(numero, texto) = segun-formato(
+  web: () => link("#pregunta-" + str(numero), texto),
+  impreso: () => link(label("pregunta-" + str(numero)), text(fill: azul, texto)),
+)
+
+
+#let ver(contenido) = segun-formato(
+  web: () => etiqueta-html("p", clase: "ver")[Ver también: #contenido],
+  impreso: () => {
+    show link: set text(fill: azul)
+    text(size: 10.5pt, style: "italic")[Ver también: #contenido]
+  },
+)
+
+
+#let contenido(total-preguntas) = segun-formato(
+  web: () => html.elem("div", attrs: (id: "contenido"), {
+    etiqueta-html("p", clase: "titulo-contenido")[Contenido]
+    outline(title: none)
+    html.elem("nav", attrs: (class: "indice-preguntas", aria-label: "Ir a una pregunta"), {
+      etiqueta-html("p", clase: "titulo-contenido")[Ir a una pregunta]
+      for numero in range(1, total-preguntas + 1) {
+        html.elem("a", attrs: (href: "#pregunta-" + str(numero)), str(numero))
+      }
+    })
+  }),
+  impreso: () => outline(title: [Contenido], indent: 1.5em),
+)
+
+
+#let boton-arriba = segun-formato(
+  web: () => html.elem(
+    "a",
+    attrs: (class: "arriba", href: "#contenido", aria-label: "Volver al contenido"),
+  )[↑],
+  impreso: () => none,
+)
+
+
+#let datos-clave(..filas) = segun-formato(
+  web: () => etiqueta-html("div", clase: "datos-clave", table(
+    columns: 3,
+    table.header[Dato][Respuesta][Pregunta],
+    ..filas.pos().flatten(),
+  )),
+  impreso: () => table(
+    columns: (auto, 1fr, auto),
+    inset: (x: 8pt, y: 7pt),
+    stroke: (x, y) => if y == 0 { (bottom: 1pt + azul) } else { (bottom: 0.4pt + luma(200)) },
+    table.header(..([Dato], [Respuesta], [Pregunta]).map(c => text(weight: "bold", fill: azul, c))),
+    ..filas.pos().flatten(),
+  ),
+)
+
+
+#let meses = (
+  "enero", "febrero", "marzo", "abril", "mayo", "junio",
+  "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre",
+)
+
+#let fecha-actualizacion = {
+  let hoy = datetime.today()
+  [#hoy.day() de #meses.at(hoy.month() - 1) de #hoy.year()]
+}

@@ -35,6 +35,7 @@ jobs:
       - name: Compilar el documento con Typst
         run: |
           export SOURCE_DATE_EPOCH=$(git log -1 --format=%ct -- '*.typ')
+          echo "SOURCE_DATE_EPOCH=$SOURCE_DATE_EPOCH" >> "$GITHUB_ENV"
           typst compile cuestionario_himno_nacional.typ "$PDF"
 
       - name: Guardar el PDF actualizado en el repositorio
@@ -54,6 +55,7 @@ jobs:
           mkdir -p _site
           typst compile --features html --format html cuestionario_himno_nacional.typ _site/index.html
           perl -0pi -e 'BEGIN { local $/; open my $f, "<", "web/head.html"; $h = <$f> } s#</head>#$h</head>#' _site/index.html
+          perl -pi -e "s/__FECHA__/$(date -u -d @$SOURCE_DATE_EPOCH +%F)/" _site/index.html
           typst compile cuestionario_himno_nacional.typ _site/portada.png --pages 1 --ppi 100
           perl web/markdown.pl _site/index.html "https://johndoe402.github.io/Cuestionario-Civico-Del-Himno-Nacional-de-Honduras-/" > _site/index.md
           cp _site/index.md _site/llms-full.txt

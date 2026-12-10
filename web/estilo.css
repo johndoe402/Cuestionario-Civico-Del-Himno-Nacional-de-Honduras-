@@ -216,3 +216,92 @@ td {
 .centrado {
   text-align: center;
 }
+
+#contenido {
+  margin: 2rem 0;
+  padding: 1rem 1.4rem;
+  border-radius: 6px;
+  background: var(--gris);
+}
+
+#contenido nav[role="doc-toc"] {
+  margin: 0;
+  padding: 0;
+}
+
+.titulo-contenido {
+  margin: 0.4rem 0 0.6rem;
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: var(--azul);
+}
+
+.indice-preguntas {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(2.6rem, 1fr));
+  gap: 0.35rem;
+  margin-top: 1.2rem;
+}
+
+.indice-preguntas .titulo-contenido {
+  grid-column: 1 / -1;
+}
+
+.indice-preguntas a {
+  padding: 0.2rem 0;
+  border-radius: 4px;
+  text-align: center;
+  text-decoration: none;
+  font-size: 0.95rem;
+  background: #fff;
+}
+
+.indice-preguntas a:hover,
+.indice-preguntas a:focus {
+  color: #fff;
+  background: var(--azul);
+}
+
+.datos-clave {
+  overflow-x: auto;
+}
+
+.datos-clave table {
+  width: 100%;
+  margin: 1rem 0;
+}
+
+.datos-clave th,
+.datos-clave td {
+  padding: 0.5rem 0.6rem;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid #dde3ec;
+}
+
+.datos-clave th {
+  color: var(--azul);
+  border-bottom: 2px solid var(--azul);
+}
+
+.ver {
+  margin: 0.6rem 0 0;
+  font-size: 0.95rem;
+  font-style: italic;
+}
+
+.arriba {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  width: 2.8rem;
+  height: 2.8rem;
+  border-radius: 50%;
+  line-height: 2.8rem;
+  text-align: center;
+  text-decoration: none;
+  font-size: 1.3rem;
+  color: #fff;
+  background: var(--azul);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+}

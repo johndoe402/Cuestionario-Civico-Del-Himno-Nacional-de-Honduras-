@@ -12,14 +12,36 @@
   [Francisco Arístides Medina M.],
 )
 
-#outline(title: [Contenido], indent: 1.5em)
+#contenido(100)
+
+
+= Datos clave para memorizar
+
+Un resumen de los datos que más se preguntan. Cada uno enlaza a la pregunta donde se explica
+completo.
+
+#datos-clave(
+  ([Autor de la letra], [Augusto Constancio Coello Estévez], pregunta(10)[10]),
+  ([Autor de la música], [Carlos Hartling], pregunta(11)[11]),
+  ([Estructura], [8 estrofas con el coro y 64 versos decasílabos], pregunta(2)[2]),
+  ([Compás y tonalidad], [Cuatro cuartos, en Si bemol mayor], [#pregunta(5)[5], #pregunta(6)[6]]),
+  ([Primera vez que se cantó], [Escuela "Guadalupe Reyes", Tegucigalpa, 15 de septiembre de 1904], pregunta(15)[15]),
+  ([Decreto que lo hizo oficial], [Nº 42 del 13 de noviembre de 1915, presidente Alberto Membreño], [#pregunta(21)[21], #pregunta(22)[22]]),
+  ([Decreto de aprobación], [Nº 34 del 23 de enero de 1917], pregunta(24)[24]),
+  ([Símbolos mayores], [El Escudo, la Bandera y el Himno Nacional], pregunta(31)[31]),
+  ([Bandera como símbolo nacional], [Decreto Nº 7 del 16 de febrero de 1866], pregunta(64)[64]),
+  ([Día de la Bandera], [1 de septiembre], pregunta(63)[63]),
+  ([Las cinco estrellas], [El ideal de Morazán de volver a unir a Centroamérica], pregunta(68)[68]),
+  ([Escudo Nacional], [Decreto Nº 16 del 10 de enero de 1935], pregunta(81)[81]),
+  ([Leyenda del óvalo del Escudo], [República de Honduras, Libre, Soberana e Independiente, 15 de septiembre de 1821], pregunta(83)[83]),
+)
 
 
 = Cuestionario Cívico
 #subtitulo[Breves preguntas y respuestas]
 
 
-== A. Del himno nacional, su historia y otros datos
+== A. Del Himno Nacional de Honduras, su historia y otros datos
 
 #qa(1)[¿Qué es nuestro Himno Nacional?][
   Es el canto oficial de todos los hondureños y nos expresa un sentimiento colectivo de
@@ -29,6 +51,8 @@
 #qa(2)[¿Cómo está compuesto el Himno Nacional literalmente?][
   Literalmente está compuesto de ocho estrofas incluyendo el coro y cada estrofa está
   formada por ocho versos decasílabos, siendo en su total 64 versos.
+
+  #ver[#link(<letra-himno>)[la letra completa del Himno]]
 ]
 
 #qa(3)[¿Dónde lleva el acento métrico cada verso del Himno Nacional?][
@@ -52,6 +76,8 @@
 #qa(5)[¿Con qué ritmo debe cantarse el Himno Nacional?][
   Debe cantarse con ritmo de marcha en compás de cuatro cuartos especialmente el coro y en
   una forma moderada y pasiva los solos.
+
+  #ver[#pregunta(33)[cómo marcar el compás de cuatro cuartos]]
 ]
 
 #qa(6)[¿En qué tonalidad debe hacerse la entonación del Himno Nacional?][
@@ -85,6 +111,8 @@
 #qa(12)[¿Quién es el autor del argumento y explicación del Himno Nacional?][
   Es el Licenciado Gualberto Cantarero Palacios nacido en la aldea de San Jerónimo,
   municipio de Jesús de Otoro, departamento de Intibucá.
+
+  #ver[#link(<explicacion-himno>)[el argumento y la explicación de cada estrofa]]
 ]
 
 #qa(13)[¿Qué himnos se cantaban antes de que se oficializara el Himno Nacional?][
@@ -141,6 +169,8 @@
 #qa(22)[¿Qué decreto emitió el Poder Ejecutivo para declarar oficial nuestro Himno Nacional?][
   El Poder Ejecutivo constituido por el Presidente de la República, doctor don Alberto
   Membreño en Consejo de Ministros emitió el decreto No. 42 del 13 de noviembre de 1915.
+
+  #ver[#pregunta(24)[el decreto de aprobación Nº 34]]
 ]
 
 #qa(23)[¿Por qué órgano fue publicado el decreto No. 42 del Poder Ejecutivo?][
@@ -184,6 +214,8 @@
   Constituyen una alusión en orden cronológico de los principales hechos y fenómenos
   históricos, comenzando con la existencia precolombina y terminando con la organización
   del Estado libre, soberano e independiente.
+
+  #ver[#link(<explicacion-himno>)[el argumento y la explicación de cada estrofa]]
 ]
 
 #qa(30)[¿Cómo se define la palabra HIMNO en términos generales?][
@@ -192,6 +224,8 @@
 
 #qa(31)[¿Cuáles son nuestros símbolos mayores?][
   Según su orden de creación son: el Escudo, la Bandera y el Himno Nacional.
+
+  #ver[#pregunta(80)[el Escudo], #pregunta(57)[la Bandera] y #pregunta(1)[el Himno Nacional]]
 ]
 
 #qa(32)[¿Cuáles son nuestros Símbolos Menores?][
@@ -272,16 +306,22 @@
 
 #qa(45)[¿Por qué razón podemos afirmar que nuestro Himno Nacional es Patriótico?][
   Por su séptima y última estrofa.
+
+  #ver[#link(<estrofa-7>)[la explicación de la séptima estrofa]]
 ]
 
 #qa(46)[¿Por qué razón podemos asegurar que es Histórico?][
   Porque en el orden cronológico de la primera a la sexta estrofa nos habla de
   acontecimientos ocurridos desde la época precolombina hasta nuestros días.
+
+  #ver[#link(<explicacion-himno>)[el argumento y la explicación de cada estrofa]]
 ]
 
 #qa(47)[¿Por qué razón nuestro Himno Nacional tiene carácter Jurídico?][
   Porque está amparado en sus dos decretos que para nosotros los hondureños son leyes
   estos decretos son el Nº 42 de su emisión y el decreto Nº 34 de su aprobación.
+
+  #ver[#pregunta(22)[el decreto Nº 42] y #pregunta(24)[el decreto Nº 34]]
 ]
 
 #qa(48)[¿Por qué razón nuestro Himno tiene carácter artístico?][
@@ -302,6 +342,8 @@
   que viene a ser nuestro territorio nacional, sobre él nace y resplandece el sol que fue
   imagen de adoración por nuestros antepasados y nos expresa en su plenitud que la vida
   productiva del país progresa y se desarrolla a manera de perenne juventud.
+
+  #ver[#link(<estrofa-coro>)[el argumento y la explicación completa del coro]]
 ]
 
 #qa(50)[¿Cuál es la explicación de la primera estrofa del SOLO?][
@@ -312,6 +354,8 @@
   La palabra india personifica a Honduras, y virgen porque hasta ese momento histórico no
   había sido visitada por personas extrañas. Hermosa por sus enormes riquezas naturales,
   bañadas por los dos mares así se encontraba nuestra Patria al hallazgo del descubridor.
+
+  #ver[#link(<estrofa-1>)[el argumento y la explicación completa de la primera estrofa]]
 ]
 
 #qa(51)[¿Cuál es la explicación de la segunda estrofa del SOLO?][
@@ -321,6 +365,8 @@
   del territorio el 17 de agosto del año 1502 en nombre de los Reyes Españoles Fernando e
   Isabel. Quedando desde entonces bajo el dominio de España nuestra patria que por lo
   pronto era llamada Hibueras.
+
+  #ver[#link(<estrofa-2>)[el argumento y la explicación completa de la segunda estrofa]]
 ]
 
 #qa(52)[¿Cuál es la explicación de la tercera estrofa del SOLO?][
@@ -337,6 +383,8 @@
   nacional hasta que en forma vil y traidora los españoles dieron muerte al caudillo
   siendo de esta manera inútil que nuestro héroe ofrendara su vida y su sangre por la
   defensa y la libertad de su pueblo.
+
+  #ver[#link(<estrofa-3>)[el argumento y la explicación completa de la tercera estrofa]]
 ]
 
 #qa(53)[¿Cuál es la explicación de la cuarta estrofa del SOLO?][
@@ -347,6 +395,8 @@
 
   Por fin nuestra Patria escuchó el grito libertador que venía del otro lado del Océano
   Atlántico a través del movimiento revolucionario Francés.
+
+  #ver[#link(<estrofa-4>)[el argumento y la explicación completa de la cuarta estrofa]]
 ]
 
 #qa(54)[¿Cuál es la explicación de la quinta estrofa del SOLO?][
@@ -360,6 +410,8 @@
 
   En este tiempo se estableció la obligación de rendir culto a la "Razón" que fue elevada
   a la categoría de Diosa de los franceses.
+
+  #ver[#link(<estrofa-5>)[el argumento y la explicación completa de la quinta estrofa]]
 ]
 
 #qa(55)[¿Cuál es la explicación de la sexta estrofa del SOLO?][
@@ -372,6 +424,8 @@
 
   Desde entonces desapareció la dominación española a manera de un ave negra y dañina que
   se perdió en el horizonte para que nuestra Patria quedara libre.
+
+  #ver[#link(<estrofa-6>)[el argumento y la explicación completa de la sexta estrofa]]
 ]
 
 #qa(56)[¿Cuál es la explicación de la séptima estrofa del SOLO?][
@@ -380,10 +434,12 @@
   nacional que para nosotros es sagrada, porque encierra el orgullo y la dignidad
   colectiva de todo el pueblo hondureño. Morir por defender nuestra Patria significará
   llenarnos de gloria y será un gran ejemplo para las generaciones futuras.
+
+  #ver[#link(<estrofa-7>)[el argumento y la explicación completa de la séptima estrofa]]
 ]
 
 
-== C. De la Bandera, su Historia, usos y otros datos
+== C. De la Bandera Nacional de Honduras, su historia, usos y otros datos
 
 #qa(57)[¿Qué es la Bandera?][
   En su más alta significación, es el símbolo de la nacionalidad y representación genuina
@@ -428,6 +484,8 @@
   Estableció que nuestra bandera constará de dos franjas color azul turquesa y una blanca
   al centro la que llevará cinco estrellas. El ancho de las tres franjas deberá estar
   contenido dos veces en la longitud formando un rectángulo.
+
+  #ver[#pregunta(77)[cómo confeccionar la Bandera Nacional]]
 ]
 
 #qa(66)[¿Qué simbolizan y qué representan las franjas azules de nuestra Bandera Nacional?][
@@ -507,6 +565,8 @@
   inferior, que debe ser de color azul oscuro o turquí, de tafetán, seda o de cualquier
   otra clase de tela fina, debiendo ser de la misma calidad la tela para la franja blanca
   que va en el centro.
+
+  #ver[#pregunta(77)[cómo confeccionar la Bandera Nacional]]
 ]
 
 #qa(75)[¿Qué recomendaciones debemos tomar en cuenta para un correcto uso y conservación de la Bandera?][
@@ -618,7 +678,7 @@
 ]
 
 
-== F. Del escudo, su significado e interpretación de sus atributos
+== F. Del Escudo Nacional de Honduras, su significado e interpretación de sus atributos
 
 #qa(79)[¿En términos generales cómo se define el Escudo?][
   Se define como "el campo, superficie o espacio en que se portan los blasones de reinos,
@@ -685,6 +745,8 @@
   Simboliza el rectángulo donde se guarda la gloriosa fecha de nuestra independencia de
   España, conteniendo en su interior la leyenda que dice: "REPÚBLICA DE HONDURAS LIBRE
   SOBERANA E INDEPENDIENTE 15 DE SEPTIEMBRE DE 1821".
+
+  #ver[#pregunta(83)[la posición del triángulo y el óvalo]]
 ]
 
 #qa(91)[¿Qué aparece en la parte superior e inferior del óvalo?][
@@ -740,7 +802,7 @@
 ]
 
 
-= Himno Nacional de Honduras
+= Letra del Himno Nacional de Honduras <letra-himno>
 
 #autores-himno[
   Letra: Augusto C. Coello \
@@ -761,14 +823,14 @@
 )
 
 
-= Argumento y Explicación del Himno Nacional
+= Argumento y explicación de las estrofas del Himno Nacional <explicacion-himno>
 
 La explicación oficial del Himno Nacional de Honduras fue elaborada por el Lic. Gualberto
 Cantarero Palacios. En las páginas siguientes se presenta, estrofa por estrofa, el *argumento*
 (la idea central que desarrolla cada estrofa) y una *explicación* de su contenido, con los
 hechos históricos, personajes y símbolos a los que se refiere el poeta.
 
-#explicacion[Coro][#letra-coro][
+#explicacion([Coro], "estrofa-coro")[#letra-coro][
   Describe los dos grandes símbolos de la Patria: la Bandera y el Escudo Nacional.
 ][
   Los cuatro primeros versos describen la *Bandera*. El azul es un pedazo de cielo ("lampo
@@ -787,7 +849,7 @@ hechos históricos, personajes y símbolos a los que se refiere el poeta.
   significa que la vida de la nación comienza y se renueva cada día.
 ]
 
-#explicacion[Primera estrofa][#letra-1][
+#explicacion([Primera estrofa], "estrofa-1")[#letra-1][
   Honduras antes de la llegada de los españoles y su descubrimiento por Cristóbal Colón en 1502.
 ][
   El poeta personifica a Honduras como una hermosa joven indígena. Es "virgen" porque
@@ -801,7 +863,7 @@ hechos históricos, personajes y símbolos a los que se refiere el poeta.
   manto" son las olas del mar que bañan sus playas, como si consagraran el descubrimiento.
 ]
 
-#explicacion[Segunda estrofa][#letra-2][
+#explicacion([Segunda estrofa], "estrofa-2")[#letra-2][
   El sueño y la travesía de Colón, y la toma de posesión de nuestra tierra en nombre de España.
 ][
   Colón venía de Europa, "un país donde el sol se levanta", al otro lado del Atlántico
@@ -817,7 +879,7 @@ hechos históricos, personajes y símbolos a los que se refiere el poeta.
   extraño pendón"): la de España.
 ]
 
-#explicacion[Tercera estrofa][#letra-3][
+#explicacion([Tercera estrofa], "estrofa-3")[#letra-3][
   La conquista española y la resistencia indígena encabezada por Lempira (1537).
 ][
   Después del descubrimiento vino la conquista. Los españoles, movidos por la ambición y
@@ -838,7 +900,7 @@ hechos históricos, personajes y símbolos a los que se refiere el poeta.
   nadie conoce y la silueta del peñón donde cayó.
 ]
 
-#explicacion[Cuarta estrofa][#letra-4][
+#explicacion([Cuarta estrofa], "estrofa-4")[#letra-4][
   Los tres siglos de dominación colonial y el primer eco de libertad que llega desde Europa.
 ][
   Durante unos trescientos años los hondureños vivieron sometidos a las autoridades
@@ -851,7 +913,7 @@ hechos históricos, personajes y símbolos a los que se refiere el poeta.
   revolucionario: es el "león" que rugía indignado.
 ]
 
-#explicacion[Quinta estrofa][#letra-5][
+#explicacion([Quinta estrofa], "estrofa-5")[#letra-5][
   La Revolución francesa, ejemplo de lucha por la libertad para los pueblos oprimidos.
 ][
   El "león" de la estrofa anterior es Francia. A partir de 1789 el pueblo francés se
@@ -868,7 +930,7 @@ hechos históricos, personajes y símbolos a los que se refiere el poeta.
   el deseo de su propia independencia.
 ]
 
-#explicacion[Sexta estrofa][#letra-6][
+#explicacion([Sexta estrofa], "estrofa-6")[#letra-6][
   La independencia de Honduras el 15 de septiembre de 1821.
 ][
   Igual que Francia, Honduras despertó de su largo sueño de servidumbre ("tu sueño servil
@@ -882,7 +944,7 @@ hechos históricos, personajes y símbolos a los que se refiere el poeta.
   cabellera del monte salvaje").
 ]
 
-#explicacion[Séptima estrofa][#letra-7][
+#explicacion([Séptima estrofa], "estrofa-7")[#letra-7][
   El juramento de los hondureños de defender la Patria y su Bandera hasta la muerte.
 ][
   Es la estrofa del compromiso. Los hijos de Honduras juran poner todas sus fuerzas,
@@ -896,3 +958,18 @@ hechos históricos, personajes y símbolos a los que se refiere el poeta.
   pliegues, aunque sean muchos, pero siempre con honor, dejando a las generaciones futuras
   un ejemplo digno de imitar.
 ]
+
+
+= Fuente y créditos
+
+- *Texto:* transcripción del folleto _Cuestionario Cívico del Himno Nacional de Honduras_,
+  de Francisco Arístides Medina M.
+- *Himno Nacional:* letra de Augusto C. Coello y música de Carlos Hartling.
+- *Argumento y explicación de las estrofas:* resumen de la explicación oficial del Lic.
+  Gualberto Cantarero Palacios (#pregunta(12)[pregunta 12]).
+- *Gráficas:* la marcación del compás y las gráficas D y E fueron redibujadas para esta
+  edición.
+- *Código fuente:* #text(fill: azul, link("https://github.com/johndoe402/Cuestionario-Civico-Del-Himno-Nacional-de-Honduras-")[repositorio en GitHub]).
+- *Última actualización:* #fecha-actualizacion.
+
+#boton-arriba

@@ -10,6 +10,8 @@ my $html = do { local $/; <$f> };
 $html =~ s{.*?<body[^>]*>}{}s;
 $html =~ s{</body>.*}{}s;
 $html =~ s{<nav\b.*?</nav>}{}gs;
+$html =~ s{<p class="titulo-contenido">.*?</p>}{}gs;
+$html =~ s{<a\b[^>]*class="arriba"[^>]*>.*?</a>}{}gs;
 $html =~ s{<svg\b.*?</svg>}{\n\n*(Gráfica disponible en la página web y en el PDF.)*\n\n}gs;
 $html =~ s{\s*\n\s*}{ }g;
 
