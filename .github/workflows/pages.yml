@@ -56,6 +56,7 @@ jobs:
           typst compile --features html --format html cuestionario_himno_nacional.typ _site/index.html
           perl -0pi -e 'BEGIN { local $/; open my $f, "<", "web/head.html"; $h = <$f> } s#</head>#$h</head>#' _site/index.html
           perl -pi -e "s/__FECHA__/$(date -u -d @$SOURCE_DATE_EPOCH +%F)/" _site/index.html
+          perl -pi -e "s/(estilo\.css|nav\.js)\"/\$1?v=${GITHUB_SHA::7}\"/g" _site/index.html
           typst compile cuestionario_himno_nacional.typ _site/portada.png --pages 1 --ppi 100
           perl web/markdown.pl _site/index.html "https://johndoe402.github.io/Cuestionario-Civico-Del-Himno-Nacional-de-Honduras-/" > _site/index.md
           cp _site/index.md _site/llms-full.txt
