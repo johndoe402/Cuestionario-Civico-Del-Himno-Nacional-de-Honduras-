@@ -361,6 +361,8 @@ td {
 
   .contenido .panel {
     position: absolute;
+    display: flex;
+    flex-direction: column;
     top: 100%;
     left: 0;
     right: 0;
@@ -369,6 +371,14 @@ td {
     padding-bottom: 1rem;
     background: var(--gris);
     box-shadow: 0 10px 18px rgba(0, 0, 0, 0.2);
+  }
+
+  .contenido .indice-preguntas {
+    order: -1;
+    margin-top: 0;
+    margin-bottom: 0.8rem;
+    border-top: none;
+    border-bottom: 1px solid #dde3ec;
   }
 
   .pregunta,

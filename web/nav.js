@@ -8,6 +8,10 @@ function ajustarContenido() {
 ajustarContenido();
 pantallaAncha.addEventListener("change", ajustarContenido);
 
+if (!pantallaAncha.matches) {
+  contenido.querySelector(".indice-preguntas").open = true;
+}
+
 function cerrarMenu() {
   if (!pantallaAncha.matches) contenido.open = false;
 }
