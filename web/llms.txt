@@ -1,6 +1,6 @@
 # Cuestionario Cívico del Himno Nacional de Honduras
 
-> Transcripción del Cuestionario Cívico del Himno Nacional de Honduras, de Francisco Arístides Medina M.: 100 preguntas y respuestas sobre el Himno, la Bandera y el Escudo Nacional, la letra completa del Himno (Augusto C. Coello y Carlos Hartling) y el argumento y explicación de cada estrofa. Texto en español. Se puede leer, citar y procesar libremente.
+> Transcripción del Cuestionario Cívico del Himno Nacional de Honduras, de Francisco Arístides Medina M.: 100 preguntas y respuestas sobre el Himno, la Bandera y el Escudo Nacional, la Oración del Hondureño, el Juramento a la Patria, la letra completa del Himno (Augusto C. Coello y Carlos Hartling), el argumento y explicación de cada estrofa, las biografías de sus autores y un glosario de 100 palabras. Texto en español. Se puede leer, citar y procesar libremente.
 
 Cada pregunta tiene un ancla estable en la página: `#pregunta-1` a `#pregunta-100`.
 
@@ -12,12 +12,17 @@ Cada pregunta tiene un ancla estable en la página: `#pregunta-1` a `#pregunta-1
 
 ## Secciones
 
+- Oración del Hondureño, de Froylán Turcios
 - A. Del Himno Nacional, su historia y otros datos
 - B. De la explicación del Himno Nacional en forma breve
 - C. De la Bandera, su historia, usos y otros datos (con D. gráfica para doblarla y E. figura para confeccionarla)
 - F. Del Escudo, su significado e interpretación de sus atributos
+- Juramento a la Patria
 - Himno Nacional de Honduras: coro y siete estrofas
 - Argumento y explicación del Himno Nacional, estrofa por estrofa
+- Presencia cívica de nuestros patricios: biografías de Augusto C. Coello y Carlos Hartling
+- Glosario de 100 palabras del Himno Nacional
+- Bibliografía del folleto original
 
 ## Opcional
 

@@ -15,26 +15,33 @@
 #contenido(("A", 1, 48), ("B", 49, 56), ("C", 57, 78), ("F", 79, 100))
 
 
-= Datos clave para memorizar
+= Oración del Hondureño
+#subtitulo[Froylán Turcios]
 
-Un resumen de los datos que más se preguntan. Cada uno enlaza a la pregunta donde se explica
-completo.
+Bendiga Dios la pródiga tierra en que nací. Fecunden el sol y las lluvias sus campos
+labrantíos; florezcan sus industrias y todas sus riquezas esplendan magníficas bajo su cielo
+de zafiro.
 
-#datos-clave(
-  ([Autor de la letra], [Augusto Constancio Coello Estévez], pregunta(10)[10]),
-  ([Autor de la música], [Carlos Hartling], pregunta(11)[11]),
-  ([Estructura], [8 estrofas con el coro y 64 versos decasílabos], pregunta(2)[2]),
-  ([Compás y tonalidad], [Cuatro cuartos, en Si bemol mayor], [#pregunta(5)[5], #pregunta(6)[6]]),
-  ([Primera vez que se cantó], [Escuela "Guadalupe Reyes", Tegucigalpa, 15 de septiembre de 1904], pregunta(15)[15]),
-  ([Decreto que lo hizo oficial], [Nº 42 del 13 de noviembre de 1915, presidente Alberto Membreño], [#pregunta(21)[21], #pregunta(22)[22]]),
-  ([Decreto de aprobación], [Nº 34 del 23 de enero de 1917], pregunta(24)[24]),
-  ([Símbolos mayores], [El Escudo, la Bandera y el Himno Nacional], pregunta(31)[31]),
-  ([Bandera como símbolo nacional], [Decreto Nº 7 del 16 de febrero de 1866], pregunta(64)[64]),
-  ([Día de la Bandera], [1 de septiembre], pregunta(63)[63]),
-  ([Las cinco estrellas], [El ideal de Morazán de volver a unir a Centroamérica], pregunta(68)[68]),
-  ([Escudo Nacional], [Decreto Nº 16 del 10 de enero de 1935], pregunta(81)[81]),
-  ([Leyenda del óvalo del Escudo], [República de Honduras, Libre, Soberana e Independiente, 15 de septiembre de 1821], pregunta(83)[83]),
-)
+Mi corazón y mi pensamiento, en una sola voluntad, exaltarán su nombre, en un constante
+esfuerzo por su cultura.
+
+Número en acción en la conquista de sus altos valores morales, factor permanente de la paz y
+del trabajo, me sumaré a sus energías; y en el hogar, en la sociedad o en los negocios
+públicos, en cualquier aspecto de mi destino, siempre tendré presente mi obligación
+ineludible de contribuir a la gloria de Honduras.
+
+Huiré del alcohol y del juego, y de todo cuanto pueda disminuir mi personalidad, para merecer
+el honor de figurar entre sus hijos mejores.
+
+Respetaré sus símbolos eternos y la memoria de sus próceres, admirando a sus hombres ilustres
+y a todos los que sobresalgan por enaltecerla.
+
+Y no olvidaré jamás que mi primer deber será, en todo tiempo, defender con valor su
+soberanía, su integridad territorial, su dignidad de nación independiente; prefiriendo morir
+mil veces antes que ver profanado su suelo, roto su escudo, vencido su brillante pabellón.
+
+Bendiga Dios la pródiga tierra en que nací, libre y civilizada, agrande su poder en los
+tiempos y brille su nombre en las amplias conquistas de la justicia y del derecho.
 
 
 = Cuestionario Cívico
@@ -802,6 +809,15 @@ completo.
 ]
 
 
+= Juramento a la Patria
+
+#nota[
+  Juro fidelidad a la Bandera Nacional, símbolo de la unidad, justicia, libertad y paz;
+  invocando la protección de Dios y en ejemplo de nuestros próceres, prometo honrar a la
+  Patria, servirla y defenderla bajo un solo propósito para beneficio de todos.
+]
+
+
 = Letra del Himno Nacional de Honduras <letra-himno>
 
 #autores-himno[
@@ -826,7 +842,8 @@ completo.
 = Argumento y explicación de las estrofas del Himno Nacional <explicacion-himno>
 
 La explicación oficial del Himno Nacional de Honduras fue elaborada por el Lic. Gualberto
-Cantarero Palacios. En las páginas siguientes se presenta, estrofa por estrofa, el *argumento*
+Cantarero Palacios y publicada en el _Boletín Militar_ No. 3, de diciembre de 1951.
+En las páginas siguientes se presenta, estrofa por estrofa, el *argumento*
 (la idea central que desarrolla cada estrofa) y una *explicación* de su contenido, con los
 hechos históricos, personajes y símbolos a los que se refiere el poeta.
 
@@ -960,13 +977,218 @@ hechos históricos, personajes y símbolos a los que se refiere el poeta.
 ]
 
 
+= Presencia cívica de nuestros patricios del Himno Nacional
+
+Breves datos biográficos de los autores de la letra y de la música del Himno Nacional de
+Honduras.
+
+== Augusto C. Coello <biografia-coello>
+
+Augusto Constancio Coello Estévez nació en Tegucigalpa el 1 de septiembre de 1883, hijo del
+abogado Adán Coello y de doña Adela Estévez. Se casó con Joselina Castillo, con quien tuvo
+seis hijos: Augusto, Rafael Alberto, Jorge Antonio, Antonio José, Joselina y María de los
+Ángeles.
+
+Cursó la primaria y el bachillerato en el colegio eclesiástico de Tegucigalpa y comenzó la
+carrera de Derecho en la Universidad Nacional. Escribió la letra del Himno Nacional en 1904,
+cuando tenía 21 años.
+
+Ocupó numerosos cargos públicos:
+
+- *Gobierno del general Manuel Bonilla:* subsecretario de Relaciones Exteriores, secretario
+  privado de la Presidencia, secretario de la Comandancia General del Ejército y diputado a
+  la Asamblea Nacional Constituyente (1904–1906).
+- *Gobierno del doctor Francisco Bertrand:* secretario privado de la Presidencia, diputado
+  al Congreso Nacional, comandante de armas, alcalde de La Ceiba, comandante del puerto de
+  Omoa y gobernador político de Intibucá.
+- *Gobierno del doctor Miguel Paz Barahona:* ministro de Relaciones Exteriores y jefe de la
+  delegación hondureña en las conferencias de límites de Cuyamel.
+
+En 1930 presidió el Primer Congreso de Periodistas de Honduras. Fue un periodista activo:
+en Costa Rica dirigió _La República_, _La Prensa Libre_, _El Pabellón Rojo_ y _La Opinión_,
+y en Honduras, _El Imparcial_ y _En Marcha_.
+
+Entre sus obras en prosa y verso destacan el «Himno Nacional de Honduras», «Himno a los
+Héroes del 56», «Canto a la Bandera», «Himno a la Madre», el «Digesto Constitucional de
+Honduras», «Como el agua», «El Tratado de 1843 con los indios misquitos» y «Las Islas del
+Cisne».
+
+Murió en San Salvador el 8 de septiembre de 1941.
+
+#ver[#pregunta(10)[pregunta 10]]
+
+== Carlos Hartling <biografia-hartling>
+
+Carlos Hartling nació el 2 de septiembre de 1869 en Schlotheim, cerca de Erfurt, Alemania,
+hijo de Jorge Hartling y Enriqueta Hartling. Se casó con Guadalupe Ferrari, con quien tuvo
+dos hijas: Enriqueta y Alicia.
+
+Estudió música en el Conservatorio del Gran Duque de Weimar, continuó en el Gran
+Conservatorio de Leipzig y terminó en la Academia Musical de Múnich. En Alemania dirigió
+escuelas de música, orquestas y tres bandas militares.
+
+Dirigía la banda del Regimiento de Infantería No. 71 de Erfurt cuando, en 1896, el gobierno
+del doctor Policarpo Bonilla lo contrató para organizar y dirigir una banda marcial y una
+orquesta en Honduras. Su primera presentación en concierto fue en el parque Morazán. En 1920
+también dirigió la banda de los Supremos Poderes de El Salvador.
+
+Entre sus composiciones figuran la música del «Himno Nacional de Honduras», «Saludo de
+Tegucigalpa», «Bajo la Bandera Hondureña», «En las montañas hondureñas», «El murmullo de los
+pinos hondureños», «Marcha del General Morazán» y «Paz Eterna», marcha fúnebre estrenada en
+el sepelio del presidente general Manuel Bonilla.
+
+Murió de fiebre amarilla el 13 de agosto de 1920 en Santa Tecla, El Salvador, donde
+descansan sus restos.
+
+#ver[#pregunta(11)[pregunta 11]]
+
+
+= Glosario del Himno Nacional
+
+Cien palabras para entender mejor el Himno Nacional, la Bandera y el Escudo.
+
+/ Aborigen: Persona o pueblo originario del lugar donde vive; los primeros habitantes de un
+  territorio.
+/ Absolutismo: Forma de gobierno en la que el rey concentra todo el poder, sin límites ni
+  controles.
+/ Aljaba: Estuche para guardar y llevar las flechas; aparece en el Escudo Nacional.
+/ Alzar: Levantar o poner en alto; también, rebelarse contra una autoridad.
+/ Almádena: Martillo grande de hierro y mango largo que se usa para romper piedras.
+/ Ansiedad: Inquietud intensa por algo que se espera o se desea.
+/ Arcabuz: Arma de fuego antigua, antecesora del fusil.
+/ Arriar: Bajar una bandera o una vela que estaba izada.
+/ Asta: Palo o mástil en cuyo extremo se coloca la bandera.
+/ Astro: Cuerpo celeste, como el Sol, la Luna o una estrella.
+/ Atlante: Forma poética de nombrar al océano Atlántico.
+/ Atributo: Figura que representa una cualidad; por ejemplo, cada elemento del Escudo.
+/ Audaz: Que se atreve a hacer algo difícil o peligroso; valiente, osado.
+/ Bandera: Tela rectangular sujeta a un asta, cuyos colores y figuras representan a un país.
+/ Barra: Pieza de hierro larga y gruesa que sirve de palanca; una de las herramientas del
+  Escudo.
+/ Barreno: Herramienta para perforar la roca y otros materiales duros.
+/ Blasón: Cada una de las figuras que forman un escudo de armas.
+/ Bravías: Feroces, indómitas; en el coro, las olas agitadas del mar.
+/ Cacique: Jefe o señor de un pueblo indígena.
+/ Castillo: Edificio fortificado con murallas y torres para la defensa.
+/ Cima: Parte más alta de un monte o de un volcán.
+/ Clero: Conjunto de los sacerdotes y religiosos de la Iglesia.
+/ Coloniaje: Época en que Honduras fue colonia de España.
+/ Compás: Medida del tiempo en la música; también, el movimiento de la mano con que se
+  marcan sus tiempos.
+/ Coro: Parte del Himno que se repite; también, grupo de personas que cantan juntas.
+/ Cuadrilongo: Figura de cuatro lados más larga que ancha; rectángulo.
+/ Cuenca: Terreno hundido rodeado de alturas; en el Himno, el lecho de los mares.
+/ Cuernos: Prolongaciones duras de la cabeza de algunos animales; en el Escudo, los cuernos
+  de la abundancia.
+/ Cuña: Pieza de metal o madera terminada en filo, que sirve para partir o ajustar; una de
+  las herramientas del Escudo.
+/ Dantón, Jorge Jacobo: Político y orador de la Revolución francesa, mencionado en la quinta
+  estrofa.
+/ Decreto: Resolución que dicta una autoridad sobre un asunto de su competencia.
+/ Desplegar: Extender algo que estaba doblado, como una bandera.
+/ Dombo: Domo o cúpula; en la segunda estrofa, la bóveda del cielo.
+/ Emblema: Figura que representa una idea, a veces con un lema; en el coro, el Escudo.
+/ Emisario: Persona enviada para llevar un mensaje o negociar algo.
+/ Épica: Propia de la epopeya y de las hazañas heroicas.
+/ Equilátero: Figura cuyos lados son todos iguales, como el triángulo del Escudo.
+/ Erguir: Levantar y poner derecho algo, como la frente.
+/ Esclavitud: Situación de quien está sometido por completo al dominio de otro.
+/ Escuda: Protege, defiende; en el coro, el mar que resguarda al emblema.
+/ Escudo: Arma defensiva que se llevaba en el brazo; también, el emblema oficial de una
+  nación.
+/ Eslabón: Cada una de las piezas en forma de anillo que forman una cadena.
+/ Espléndido: Magnífico, resplandeciente.
+/ Estado: Organización política de un pueblo en un territorio, con gobierno propio.
+/ Estrofa: Cada parte de un poema formada por el mismo número de versos.
+/ Extasiado: Embelesado, maravillado ante algo.
+/ Flamear: Ondear al viento, como la bandera.
+/ Fugaz: Que dura muy poco y desaparece pronto.
+/ Franja: Faja o tira; en la Bandera, cada una de sus tres bandas horizontales.
+/ Generosa: Noble, desprendida; en la séptima estrofa, la suerte de morir por la Patria.
+/ Gentil: Hermoso, agradable.
+/ Horizonte: Línea donde parecen juntarse el cielo y la tierra o el mar.
+/ Himno: Composición poética y musical que exalta a una patria, a un héroe o a una idea.
+/ Indignado: Enojado ante algo que se considera injusto.
+/ Ideal: Lo que existe solo en la mente; también, las ideas o el modelo que alguien defiende.
+/ Infame: Que carece de honra; vil, despreciable.
+/ Influjo: Influencia que algo ejerce sobre otra cosa.
+/ Ira: Enojo muy violento.
+/ Iracunda: Propensa a la ira; enfurecida.
+/ Intrepidez: Valor ante el peligro; arrojo.
+/ Izar: Hacer subir la bandera hasta lo alto del asta.
+/ Juramentar: Tomar juramento a alguien.
+/ Jurar: Afirmar o prometer algo de forma solemne.
+/ Lampo: Resplandor breve, como el de un relámpago.
+/ Leyenda: Relato tradicional con más de maravilloso que de histórico; también, el texto
+  escrito en un escudo o en una moneda.
+/ Lempira: Caudillo indígena, primer defensor de la integridad de Honduras frente a la
+  conquista.
+/ Martillo: Herramienta para golpear, con cabeza de hierro y mango.
+/ Nación: Comunidad de personas unidas por su historia, su cultura y su territorio.
+/ Nacionalidad: Condición de pertenecer a una nación.
+/ Nieve: Agua helada que cae en copos blancos; en el coro, imagen de la franja blanca.
+/ Nítida: Limpia, clara, brillante.
+/ Nobleza: Grupo social de los nobles; también, cualidad de lo noble y digno.
+/ Ondas: Elevaciones del agua en la superficie del mar; olas.
+/ Orla: Borde o franja de adorno en una tela o un vestido.
+/ Osadía: Atrevimiento, audacia.
+/ Óvalo: Figura curva cerrada, más larga que ancha, parecida a una elipse.
+/ Pabellón: Bandera nacional.
+/ Patria: Tierra a la que una persona está unida por su historia, su cultura y sus afectos.
+/ Pendón: Bandera o estandarte, por lo general más largo que ancho.
+/ Perfil: Contorno o silueta de algo visto de lado.
+/ Pliegues: Dobleces que se forman en una tela, como los de la bandera.
+/ Rectángulo: Figura de cuatro lados con cuatro ángulos rectos.
+/ Resplandor: Luz intensa que despide un cuerpo luminoso.
+/ Ritmo: Repetición ordenada de sonidos y acentos en la música o en el verso.
+/ Rumoroso: Que produce un ruido suave y continuo, como el mar.
+/ Sepulcro: Tumba, lugar donde se entierra a una persona.
+/ Servil: Propio de los siervos; sometido.
+/ Severo: Riguroso, serio, áspero.
+/ Siglo: Periodo de cien años.
+/ Sinalefa: Unión en una sola sílaba de la vocal final de una palabra y la inicial de la
+  siguiente.
+/ Símbolo: Figura que representa una idea, como la Bandera representa a la Patria.
+/ Soberbia: Orgullo excesivo acompañado de desprecio hacia los demás.
+/ Soberanía: Poder supremo e independiente de un Estado para gobernarse.
+/ Solo: Parte de una obra que canta o toca una sola persona; en el Himno, cada una de las
+  siete estrofas.
+/ Tiempo: En música, cada una de las partes del compás; también, la velocidad de una obra.
+/ Tonalidad: Conjunto de sonidos que sirve de base a una composición musical.
+/ Verso: Cada una de las líneas de un poema, sujeta a medida y ritmo.
+/ Virgen: Que conserva su pureza; se dice de la tierra aún no cultivada ni explorada.
+/ Viril: Varonil, enérgico.
+/ Volcán: Montaña por cuya abertura salen lava, gases y ceniza; figura central del Escudo.
+
+
+= Bibliografía del folleto original
+
++ _Símbolos Nacionales._ Lic. Abel Fonseca F.
++ _Educación Cívica._ Rafael Bardales B.
++ _Álbum Cívico Hondureño._ Prof. José V. Vásquez.
++ _Álbum Cívico._ Patronato Nacional de la Infancia.
++ _Material informativo sobre el Himno Nacional._ Escuela Superior del Profesorado Francisco
+  Morazán.
++ _Folleto de Decretos del Congreso Nacional._ Año de 1917.
++ _Boletín Militar_ No. 3, del año de 1951.
++ _Representación simbólica de la Nación Hondureña._ Ministerio de Educación Pública.
++ _Símbolos Nacionales. Decretos y explicación._ SECTIN. Año de 1977.
++ _Diccionario Manual Ilustrado de la Lengua Española._ Dr. Samuel Gili Gaya.
++ _Diccionario de la Lengua Española._ Grupo Editorial Océano.
++ _Homenaje a la Patria en su aniversario._ Hondutel.
+
+
 = Fuente y créditos
 
 - *Texto:* transcripción del folleto _Cuestionario Cívico del Himno Nacional de Honduras_,
   de Francisco Arístides Medina M.
+- *Oración del Hondureño:* Froylán Turcios.
 - *Himno Nacional:* letra de Augusto C. Coello y música de Carlos Hartling.
 - *Argumento y explicación de las estrofas:* resumen de la explicación oficial del Lic.
   Gualberto Cantarero Palacios (#pregunta(12)[pregunta 12]).
+- *Datos biográficos:* resumidos a partir de la sección «Presencia cívica de nuestros
+  patricios» del folleto.
+- *Glosario:* las 100 palabras del folleto, con definiciones escritas para esta edición.
 - *Gráficas:* la marcación del compás y las gráficas D y E fueron redibujadas para esta
   edición.
 - *Código fuente:* #text(fill: azul, link("https://github.com/johndoe402/Cuestionario-Civico-Del-Himno-Nacional-de-Honduras-")[repositorio en GitHub]).

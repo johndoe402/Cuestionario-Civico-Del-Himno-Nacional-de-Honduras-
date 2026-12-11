@@ -79,6 +79,13 @@
     },
   )
 
+  show terms.item: it => segun-formato(
+    web: () => it,
+    impreso: () => block(below: 0.75em, par(hanging-indent: 1.5em)[
+      #text(weight: "bold", fill: azul, it.term): #it.description
+    ]),
+  )
+
   show outline.entry.where(level: 1): it => segun-formato(
     web: () => it,
     impreso: () => {
@@ -99,7 +106,7 @@
     html.elem(
       "a",
       attrs: (class: "boton", href: "cuestionario_himno_nacional.pdf", download: ""),
-    )[Descargar PDF (288 KB)]
+    )[Descargar PDF (331 KB)]
   }),
   impreso: () => align(center + horizon)[
     #text(size: 26pt, weight: "bold", fill: azul)[#titulo]
@@ -293,21 +300,6 @@
   impreso: () => none,
 )
 
-
-#let datos-clave(..filas) = segun-formato(
-  web: () => etiqueta-html("div", clase: "datos-clave", table(
-    columns: 3,
-    table.header[Dato][Respuesta][Pregunta],
-    ..filas.pos().flatten(),
-  )),
-  impreso: () => table(
-    columns: (auto, 1fr, auto),
-    inset: (x: 8pt, y: 7pt),
-    stroke: (x, y) => if y == 0 { (bottom: 1pt + azul) } else { (bottom: 0.4pt + luma(200)) },
-    table.header(..([Dato], [Respuesta], [Pregunta]).map(c => text(weight: "bold", fill: azul, c))),
-    ..filas.pos().flatten(),
-  ),
-)
 
 
 #let meses = (
