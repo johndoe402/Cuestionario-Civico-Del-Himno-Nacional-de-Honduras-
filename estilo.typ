@@ -106,7 +106,7 @@
     html.elem(
       "a",
       attrs: (class: "boton", href: "cuestionario_himno_nacional.pdf", download: ""),
-    )[Descargar PDF (331 KB)]
+    )[Descargar PDF (377 KB)]
   }),
   impreso: () => align(center + horizon)[
     #text(size: 26pt, weight: "bold", fill: azul)[#titulo]
@@ -311,3 +311,22 @@
   let hoy = datetime.today()
   [#hoy.day() de #meses.at(hoy.month() - 1) de #hoy.year()]
 }
+
+
+#let retrato(archivo, nombre, fechas) = segun-formato(
+  web: () => html.elem("figure", attrs: (class: "retrato"), {
+    html.elem("img", attrs: (
+      src: archivo,
+      alt: "Retrato de " + nombre,
+      width: "258",
+      height: "322",
+      loading: "lazy",
+    ))
+    html.elem("figcaption")[#nombre #linebreak() #fechas]
+  }),
+  impreso: () => align(center, block(below: 1.4em, {
+    image(archivo, width: 4.2cm)
+    v(0.4em)
+    text(size: 10.5pt, style: "italic")[#nombre (#fechas)]
+  })),
+)

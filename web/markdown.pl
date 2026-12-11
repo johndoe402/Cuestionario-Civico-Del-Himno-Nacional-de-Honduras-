@@ -24,6 +24,7 @@ for my $n (1 .. 6) {
   $html =~ s{<h$n\b[^>]*>(.*?)</h$n>}{\n\n$marca $1\n\n}gs;
 }
 
+$html =~ s{<img\b([^>]*)>}{imagen($1)}ge;
 $html =~ s{<figcaption\b[^>]*>(.*?)</figcaption>}{\n\n*$1*\n\n}gs;
 $html =~ s{</?(?:strong|b)>}{**}g;
 $html =~ s{</?(?:em|i)>}{*}g;
@@ -84,4 +85,12 @@ sub limpiar {
   $texto =~ s{\s+}{ }g;
   $texto =~ s{^\s+|\s+$}{}g;
   return $texto;
+}
+
+sub imagen {
+  my ($atributos) = @_;
+  my ($src) = $atributos =~ /\bsrc="([^"]*)"/;
+  my ($alt) = $atributos =~ /\balt="([^"]*)"/;
+  return '' if !defined $src || $src =~ /^data:/;
+  return "\n\n![" . ($alt // '') . "](" . enlace($src) . ")\n\n";
 }

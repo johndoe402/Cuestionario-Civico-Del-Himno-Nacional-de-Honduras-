@@ -984,6 +984,8 @@ Honduras.
 
 == Augusto C. Coello <biografia-coello>
 
+#retrato("images/coello.jpg", "Augusto C. Coello", "1883–1941")
+
 Augusto Constancio Coello Estévez nació en Tegucigalpa el 1 de septiembre de 1883, hijo del
 abogado Adán Coello y de doña Adela Estévez. Se casó con Joselina Castillo, con quien tuvo
 seis hijos: Augusto, Rafael Alberto, Jorge Antonio, Antonio José, Joselina y María de los
@@ -1018,6 +1020,8 @@ Murió en San Salvador el 8 de septiembre de 1941.
 #ver[#pregunta(10)[pregunta 10]]
 
 == Carlos Hartling <biografia-hartling>
+
+#retrato("images/hartling.jpg", "Carlos Hartling", "1869–1920")
 
 Carlos Hartling nació el 2 de septiembre de 1869 en Schlotheim, cerca de Erfurt, Alemania,
 hijo de Jorge Hartling y Enriqueta Hartling. Se casó con Guadalupe Ferrari, con quien tuvo
@@ -1186,6 +1190,7 @@ Cien palabras para entender mejor el Himno Nacional, la Bandera y el Escudo.
 - *Himno Nacional:* letra de Augusto C. Coello y música de Carlos Hartling.
 - *Argumento y explicación de las estrofas:* resumen de la explicación oficial del Lic.
   Gualberto Cantarero Palacios (#pregunta(12)[pregunta 12]).
+- *Retratos:* dibujos a lápiz de Augusto C. Coello y Carlos Hartling.
 - *Datos biográficos:* resumidos a partir de la sección «Presencia cívica de nuestros
   patricios» del folleto.
 - *Glosario:* las 100 palabras del folleto, con definiciones escritas para esta edición.
