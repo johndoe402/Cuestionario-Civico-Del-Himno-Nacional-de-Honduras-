@@ -33,7 +33,7 @@ jobs:
           typst --version
 
       - name: Build the PDF and the site
-        run: sh build.sh
+        run: sh scripts/build.sh
 
       - name: Commit the updated PDF
         run: |

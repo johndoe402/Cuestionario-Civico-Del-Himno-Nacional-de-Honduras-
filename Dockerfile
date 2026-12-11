@@ -14,4 +14,4 @@ RUN apk add --no-cache perl git coreutils \
 
 WORKDIR /project
 
-CMD ["sh", "build.sh"]
+CMD ["sh", "scripts/build.sh"]

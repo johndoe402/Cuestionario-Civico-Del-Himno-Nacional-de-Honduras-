@@ -1,13 +1,15 @@
 #!/bin/sh
 set -eu
 
-DOCUMENT=cuestionario_himno_nacional.typ
+cd "$(dirname "$0")/.."
+
+DOCUMENT=src/cuestionario_himno_nacional.typ
 PDF=cuestionario_himno_nacional.pdf
 SITE_DIR=${SITE_DIR:-_site}
 SITE_URL=${SITE_URL:-https://johndoe402.github.io/Cuestionario-Civico-Del-Himno-Nacional-de-Honduras-/}
 
 if [ -z "${SOURCE_DATE_EPOCH:-}" ]; then
-  SOURCE_DATE_EPOCH=$(git log -1 --format=%ct -- '*.typ' 2>/dev/null || true)
+  SOURCE_DATE_EPOCH=$(git log -1 --format=%ct -- src 2>/dev/null || true)
 fi
 if [ -z "$SOURCE_DATE_EPOCH" ]; then
   SOURCE_DATE_EPOCH=$(date +%s)
@@ -31,13 +33,10 @@ perl -pi -e "s/(estilo\.css|nav\.js)\"/\$1?v=$VERSION\"/g" "$SITE_DIR/index.html
 
 typst compile "$DOCUMENT" "$SITE_DIR/portada.png" --pages 1 --ppi 100
 
-perl web/markdown.pl "$SITE_DIR/index.html" "$SITE_URL" > "$SITE_DIR/index.md"
+perl scripts/markdown.pl "$SITE_DIR/index.html" "$SITE_URL" > "$SITE_DIR/index.md"
 cp "$SITE_DIR/index.md" "$SITE_DIR/llms-full.txt"
 
-mkdir -p "$SITE_DIR/images"
-cp images/*.jpg "$SITE_DIR/images/"
-
-cp web/estilo.css web/nav.js web/sitemap.xml web/favicon.svg web/apple-touch-icon.png \
-  web/robots.txt web/llms.txt "$PDF" "$SITE_DIR/"
+cp -r web/css web/js src/images "$SITE_DIR/"
+cp web/static/* "$PDF" "$SITE_DIR/"
 
 echo "Done: $PDF and $SITE_DIR/"

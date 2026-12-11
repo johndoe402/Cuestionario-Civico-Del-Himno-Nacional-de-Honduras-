@@ -6,7 +6,7 @@ on:
     paths:
       - Dockerfile
       - compose.yaml
-      - build.sh
+      - scripts/**
       - .dockerignore
       - .github/workflows/docker.yml
   workflow_dispatch:
