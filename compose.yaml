@@ -1,7 +1,7 @@
 services:
   build:
     build: .
-    image: cuestionario-himno-typst:0.15.1
+    image: cuestionario-himno-typst:0.15.1-ts7.0.2
     user: "${UID:-1000}:${GID:-1000}"
     volumes:
       - .:/project

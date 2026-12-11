@@ -7,6 +7,9 @@ on:
       - Dockerfile
       - compose.yaml
       - scripts/**
+      - package.json
+      - tsconfig.json
+      - web/ts/**
       - .dockerignore
       - .github/workflows/docker.yml
   workflow_dispatch:
@@ -26,7 +29,7 @@ jobs:
 
       - name: Check generated files
         run: |
-          for file in cuestionario_himno_nacional.pdf _site/index.html _site/index.md _site/portada.png; do
+          for file in cuestionario_himno_nacional.pdf _site/index.html _site/index.md _site/portada.png _site/js/nav.js; do
             test -s "$file" || { echo "::error::Missing $file"; exit 1; }
             echo "OK $file"
           done

@@ -31,12 +31,18 @@ perl -0pi -e 'BEGIN { local $/; open my $f, "<", "web/head.html"; $h = <$f> } s#
 perl -pi -e "s/__FECHA__/$DATE/" "$SITE_DIR/index.html"
 perl -pi -e "s/(estilo\.css|nav\.js)\"/\$1?v=$VERSION\"/g" "$SITE_DIR/index.html"
 
+TSC=tsc
+if [ -x node_modules/.bin/tsc ]; then
+  TSC=node_modules/.bin/tsc
+fi
+"$TSC" -p tsconfig.json --outDir "$SITE_DIR/js"
+
 typst compile "$DOCUMENT" "$SITE_DIR/portada.png" --pages 1 --ppi 100
 
 perl scripts/markdown.pl "$SITE_DIR/index.html" "$SITE_URL" > "$SITE_DIR/index.md"
 cp "$SITE_DIR/index.md" "$SITE_DIR/llms-full.txt"
 
-cp -r web/css web/js src/images "$SITE_DIR/"
+cp -r web/css src/images "$SITE_DIR/"
 cp web/static/* "$PDF" "$SITE_DIR/"
 
 echo "Done: $PDF and $SITE_DIR/"

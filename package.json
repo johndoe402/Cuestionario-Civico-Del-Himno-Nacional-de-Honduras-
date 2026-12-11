@@ -1,0 +1,11 @@
+{
+  "name": "cuestionario-himno-nacional",
+  "private": true,
+  "scripts": {
+    "build": "sh scripts/build.sh",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "7.0.2"
+  }
+}
