@@ -1,4 +1,4 @@
-name: Compilar PDF y publicar en GitHub Pages
+name: Build PDF and deploy to GitHub Pages
 
 on:
   push:
@@ -26,22 +26,22 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Instalar Typst
+      - name: Install Typst
         run: |
           curl -sSL "https://github.com/typst/typst/releases/download/v${TYPST_VERSION}/typst-x86_64-unknown-linux-musl.tar.xz" \
             | tar -xJ --strip-components=1 -C /usr/local/bin typst-x86_64-unknown-linux-musl/typst
           typst --version
 
-      - name: Compilar el PDF y el sitio
-        run: sh construir.sh
+      - name: Build the PDF and the site
+        run: sh build.sh
 
-      - name: Guardar el PDF actualizado en el repositorio
+      - name: Commit the updated PDF
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add "$PDF"
           if git diff --cached --quiet; then
-            echo "El PDF no cambió."
+            echo "The PDF did not change."
           else
             git commit -m "$(( $(git rev-list --count HEAD) + 1 ))"
             git push

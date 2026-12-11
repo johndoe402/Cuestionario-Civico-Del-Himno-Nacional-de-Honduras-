@@ -1,4 +1,4 @@
-name: Probar Docker
+name: Docker test
 
 on:
   push:
@@ -6,41 +6,41 @@ on:
     paths:
       - Dockerfile
       - compose.yaml
-      - construir.sh
+      - build.sh
       - .dockerignore
       - .github/workflows/docker.yml
   workflow_dispatch:
 
 jobs:
-  probar:
+  test:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
 
-      - name: Compilar con Docker
+      - name: Build with Docker
         run: |
           export UID GID=$(id -g)
-          docker compose run --rm construir
+          docker compose run --rm build
 
-      - name: Revisar los archivos generados
+      - name: Check generated files
         run: |
-          for archivo in cuestionario_himno_nacional.pdf _site/index.html _site/index.md _site/portada.png; do
-            test -s "$archivo" || { echo "::error::Falta $archivo"; exit 1; }
-            echo "OK $archivo"
+          for file in cuestionario_himno_nacional.pdf _site/index.html _site/index.md _site/portada.png; do
+            test -s "$file" || { echo "::error::Missing $file"; exit 1; }
+            echo "OK $file"
           done
           if git diff --quiet -- cuestionario_himno_nacional.pdf; then
-            echo "El PDF es idéntico al del repositorio."
+            echo "The PDF is identical to the one in the repository."
           else
-            echo "::warning::El PDF compilado con Docker es distinto al del repositorio."
+            echo "::warning::The PDF built with Docker differs from the one in the repository."
           fi
 
-      - name: Probar el servidor local
+      - name: Test the local server
         run: |
           export UID GID=$(id -g)
-          docker compose up -d sitio
+          docker compose up -d site
           sleep 2
           curl -sf http://localhost:8080/ | grep -o '<title>[^<]*</title>'
-          curl -sf -o /dev/null http://localhost:8080/cuestionario_himno_nacional.pdf && echo "OK PDF servido"
+          curl -sf -o /dev/null http://localhost:8080/cuestionario_himno_nacional.pdf && echo "OK PDF served"
           docker compose down
